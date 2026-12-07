@@ -1,0 +1,17 @@
+{
+  "name": "projeto-lari",
+  "version": "1.0.0",
+  "description": "Website institucional para Psicóloga Larissa Santana",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "psicologia",
+    "terapia",
+    "salvador"
+  ],
+  "author": "Pedro",
+  "license": "ISC"
+}
